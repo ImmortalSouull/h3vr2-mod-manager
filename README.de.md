@@ -37,6 +37,7 @@ Collection mit all unseren Mods folgt.
 - 5 Sprachen: English, Русский, Polski, Deutsch, Español.
 - **Werkzeuge:** Installationsprüfung mit Reparatur (auch direkt vor dem Spielstart), jeden Mod auf eine seiner 3 vorherigen Versionen zurücksetzen, Protokoll aller Änderungen, Mod-Profile, Sicherung und Wiederherstellung der Spielstände, „Collect logs“ in einer ZIP-Datei.
 - Designs mit eigenen Farben.
+- **Katalog:** ein offener [Katalog mit H3VR2-Mods](https://github.com/ImmortalSouull/h3vr2-mod-catalog) direkt im Programm: Installation mit einem Klick, jeder Autor kann seinen Mod vorschlagen.
 
 ## Voraussetzungen
 

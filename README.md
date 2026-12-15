@@ -37,6 +37,7 @@ our mods will follow.
 - 5 languages: English, Русский, Polski, Deutsch, Español.
 - **Tools:** install check with a fix (also right before you start the game), rollback of each mod to one of its 3 previous versions, a journal of every change, mod profiles, backup and restore of your saves, "Collect logs" in one zip.
 - Themes with your own colours.
+- **Catalog:** an open [catalog of H3VR2 mods](https://github.com/ImmortalSouull/h3vr2-mod-catalog) inside the program: install with one click, any author can suggest their mod.
 
 ## Requirements
 

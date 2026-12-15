@@ -15,6 +15,7 @@ A mod manager for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (the Quest build
 [*]5 languages: English, Русский, Polski, Deutsch, Español
 [*][b]Tools:[/b] install check with a fix (also right before you start the game), rollback of each mod to one of its 3 previous versions, a journal of every change, mod profiles, backup and restore of your saves, "Collect logs" in one zip
 [*]Themes with your own colours
+[*][b]Catalog:[/b] an open [url=https://github.com/ImmortalSouull/h3vr2-mod-catalog]catalog of H3VR2 mods[/url] inside the program: install with one click, any author can suggest their mod
 [/list]
 
 [size=4][b]Our mods[/b][/size]
@@ -69,6 +70,7 @@ The program's code was written by the AI assistant [b]Claude[/b] (Anthropic) und
 [*]5 языков: English, Русский, Polski, Deutsch, Español
 [*][b]Инструменты:[/b] проверка установки с исправлением (и прямо перед запуском игры), откат каждого мода на одну из 3 прошлых версий, журнал всех изменений, профили модов, резервная копия и восстановление сохранений, «Collect logs» (Собрать логи) в один zip
 [*]Темы оформления со своими цветами
+[*][b]Каталог:[/b] открытый [url=https://github.com/ImmortalSouull/h3vr2-mod-catalog]каталог модов H3VR2[/url] прямо в программе: установка в один клик, любой автор может предложить свой мод
 [/list]
 
 [size=4][b]Наши моды[/b][/size]
@@ -124,6 +126,7 @@ Menedżer modów do [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (wersja na Que
 [*]5 języków: English, Русский, Polski, Deutsch, Español
 [*][b]Narzędzia:[/b] sprawdzenie instalacji z naprawą (także tuż przed uruchomieniem gry), powrót każdego moda do jednej z 3 poprzednich wersji, dziennik wszystkich zmian, profile modów, kopia zapasowa i przywracanie zapisów gry, „Collect logs” w jednym pliku zip
 [*]Motywy z własnymi kolorami
+[*][b]Katalog:[/b] otwarty [url=https://github.com/ImmortalSouull/h3vr2-mod-catalog]katalog modów H3VR2[/url] w programie: instalacja jednym kliknięciem, każdy autor może zgłosić swój mod
 [/list]
 
 [size=4][b]Nasze mody[/b][/size]
@@ -179,6 +182,7 @@ Ein Mod-Manager für [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (die Quest-Ve
 [*]5 Sprachen: English, Русский, Polski, Deutsch, Español
 [*][b]Werkzeuge:[/b] Installationsprüfung mit Reparatur (auch direkt vor dem Spielstart), jeden Mod auf eine seiner 3 vorherigen Versionen zurücksetzen, Protokoll aller Änderungen, Mod-Profile, Sicherung und Wiederherstellung der Spielstände, „Collect logs“ in einer ZIP-Datei
 [*]Designs mit eigenen Farben
+[*][b]Katalog:[/b] ein offener [url=https://github.com/ImmortalSouull/h3vr2-mod-catalog]Katalog mit H3VR2-Mods[/url] direkt im Programm: Installation mit einem Klick, jeder Autor kann seinen Mod vorschlagen
 [/list]
 
 [size=4][b]Unsere Mods[/b][/size]
@@ -234,6 +238,7 @@ Un gestor de mods para [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (la versió
 [*]5 idiomas: English, Русский, Polski, Deutsch, Español
 [*][b]Herramientas:[/b] comprobación de la instalación con reparación (también justo antes de jugar), volver cada mod a una de sus 3 versiones anteriores, registro de todos los cambios, perfiles de mods, copia de seguridad y restauración de tus partidas, «Collect logs» en un solo zip
 [*]Temas con tus propios colores
+[*][b]Catálogo:[/b] un [url=https://github.com/ImmortalSouull/h3vr2-mod-catalog]catálogo abierto de mods de H3VR2[/url] dentro del programa: instalación con un clic, cualquier autor puede proponer su mod
 [/list]
 
 [size=4][b]Nuestros mods[/b][/size]
