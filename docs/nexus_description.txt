@@ -1,0 +1,272 @@
+[size=5][b]H3VR2 Mod Manager[/b][/size]
+A mod manager for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (the Quest build) played on PC through [b]Venture[/b]. One button puts the mod loader into your own copy of the game; then add mods ([i].qmod[/i]), switch them on and off and remove them in one window. No command line, no Android tools.
+
+[color=#9a948e]Made with AI (Claude) under the author's direction and tested by the author. Not affiliated with the game's developers, Meta or Venture. No game files are stored or distributed here.[/color]
+
+[b]Current version: 1.1.0[/b]. This file is the installer [b]without mods[/b]. Every one of our mods also has a "Mod Manager with <mod>" file on its own page: the same program with that mod inside. Also on [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/releases]GitHub Releases[/url].
+
+[size=4][b]What it does[/b][/size]
+[list]
+[*]Finds the game and Venture by itself (any drive, any Venture version)
+[*][b]Install[/b]: adds the mod loader to [b]your[/b] copy of the game and keeps the original; [b]Restore original game[/b] undoes it
+[*]Mods page: add a [i].qmod[/i] (button, drag and drop or double-click the file), see what it is and what it needs, switch mods on and off, remove them. Dependencies come by themselves
+[*]Settings pages for our mods (Hands of a Pro, Cursed) with switches and sliders; changes apply in a running game
+[*]Tells you when the game, Venture or the Mod Manager has a newer version, and updates itself
+[*]5 languages: English, Русский, Polski, Deutsch, Español
+[*][b]Tools:[/b] install check with a fix (also right before you start the game), rollback of each mod to one of its 3 previous versions, a journal of every change, mod profiles, backup and restore of your saves, "Collect logs" in one zip
+[*]Themes with your own colours
+[/list]
+
+[size=4][b]Our mods[/b][/size]
+[list]
+[*][b]H3VR2: Hands of a Pro[/b] - tactical hand animations: pro grips for every gun, reloads by hand, knives and tricks
+[*][b]H3VR2: Cursed[/b] - any round, magazine, clip and attachment fits anything
+[/list]
+A collection with all our mods will follow.
+
+[size=4][b]Requirements[/b][/size]
+[list]
+[*]Windows 10 or 11 (the window uses Microsoft Edge WebView2, part of Windows)
+[*]Your own purchased copy of H3VR2, game version [b]20261210B[/b], in [b]Venture 0.3.0 (Alpha)[/b]
+[*][b]PC / Venture only[/b] - the modded game does not run on a standalone Quest
+[/list]
+
+[size=4][b]Installation[/b][/size]
+[list=1]
+[*]Unpack the zip and run [i]H3VR2-Mod-Manager-Setup.exe[/i]. Windows may say "unknown publisher": [b]More info → Run anyway[/b]. It installs itself into [i]%LOCALAPPDATA%\Programs\H3VR2 Mod Manager[/i] (no admin rights) with Desktop and Start menu shortcuts.
+[*]Close Venture and press [b]Install[/b].
+[*]Add mods on the Mods page, then start H3VR2 in Venture.
+[/list]
+Undo: Mods page → [b]Restore original game[/b], or Windows Settings → Apps → H3VR2 Mod Manager → Uninstall. The game files never leave your PC.
+
+[size=4][b]Error reports (can be turned off)[/b][/size]
+While the app is open it sends its log to the author (Sentry, stored in the EU): what it does (installs, mods, errors), which pages and buttons you open (never what you type), the app, game, Venture and Windows versions. Paths with your user name and IP addresses are hidden. No game files, saves or account data are sent. Turn it off: Help page → [b]Send diagnostic reports to the author[/b].
+
+[size=4][b]Help[/b][/size]
+Game log: [i]%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.log[/i]. App log: Help page → [b]Program logs[/b]. Problems with the app: the Bugs tab or comments here, or Discord [b]immortal_souul[/b]. Problems with other people's mods: tell their authors.
+
+[size=4][b]How it was made (how AI was used)[/b][/size]
+The program's code was written by the AI assistant [b]Claude[/b] (Anthropic) under my direction. I decided what it must do and how it looks, and tested every version on my own PC and headset. No AI-generated art, models, textures or audio are included.
+
+[size=4][b]License[/b][/size]
+© 2026 ImmortalSouull. All rights reserved - H3VR2 Mod Manager is [b]not open source[/b]. It is published only here on Nexus Mods and on [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]GitHub[/url]. You may use it and show it in videos and streams (name the program, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission - Discord: [b]immortal_souul[/b]. Other people's mods belong to their authors. Full terms: [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/blob/main/LICENSE]LICENSE[/url]; third-party parts: [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+
+[spoiler=Русский]
+[size=5][b]H3VR2 Mod Manager[/b][/size]
+Менеджер модов для [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (сборка для Quest), в которую играют на ПК через [b]Venture[/b]. Одна кнопка ставит загрузчик модов в вашу собственную копию игры; дальше добавляйте моды ([i].qmod[/i]), включайте, выключайте и удаляйте их в одном окне. Без командной строки, без инструментов Android.
+
+[color=#9a948e]Сделано с помощью ИИ (Claude) под руководством автора и проверено автором. Не связано с разработчиками игры, Meta или Venture. Здесь не хранятся и не распространяются файлы игры.[/color]
+
+[b]Текущая версия: 1.1.0[/b]. Этот файл — установщик [b]без модов[/b]. У каждого нашего мода на его собственной странице есть ещё файл «Mod Manager with <mod>»: та же программа с этим модом внутри. Также в [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/releases]GitHub Releases[/url].
+
+[size=4][b]Что умеет[/b][/size]
+[list]
+[*]Сама находит игру и Venture (на любом диске, любая версия Venture)
+[*][b]Install[/b] (Установить): добавляет загрузчик модов в [b]вашу[/b] копию игры и сохраняет оригинал; [b]Restore original game[/b] (Вернуть оригинальную игру) всё откатывает
+[*]Страница модов: добавьте [i].qmod[/i] (кнопкой, перетаскиванием или двойным щелчком по файлу), посмотрите, что это за мод и что ему нужно, включайте и выключайте моды, удаляйте их. Зависимости ставятся сами
+[*]Страницы настроек для наших модов (Hands of a Pro, Cursed) с переключателями и ползунками; изменения применяются прямо в запущенной игре
+[*]Сообщает, когда вышла новая версия игры, Venture или самого Mod Manager, и обновляется сама
+[*]5 языков: English, Русский, Polski, Deutsch, Español
+[*][b]Инструменты:[/b] проверка установки с исправлением (и прямо перед запуском игры), откат каждого мода на одну из 3 прошлых версий, журнал всех изменений, профили модов, резервная копия и восстановление сохранений, «Collect logs» (Собрать логи) в один zip
+[*]Темы оформления со своими цветами
+[/list]
+
+[size=4][b]Наши моды[/b][/size]
+[list]
+[*][b]H3VR2: Hands of a Pro[/b] — тактические анимации рук: профессиональные хваты для любого оружия, перезарядка руками, ножи и трюки
+[*][b]H3VR2: Cursed[/b] — любой патрон, магазин, обойма и обвес подходят куда угодно
+[/list]
+Позже появится коллекция со всеми нашими модами.
+
+[size=4][b]Что понадобится[/b][/size]
+[list]
+[*]Windows 10 или 11 (окно работает на Microsoft Edge WebView2, он входит в Windows)
+[*]Своя купленная копия H3VR2, версия игры [b]20261210B[/b], в [b]Venture 0.3.0 (Alpha)[/b]
+[*][b]Только ПК / Venture[/b] — игра с модами не запускается на самом Quest
+[/list]
+
+[size=4][b]Установка[/b][/size]
+[list=1]
+[*]Распакуйте zip и запустите [i]H3VR2-Mod-Manager-Setup.exe[/i]. Windows может написать «неизвестный издатель»: [b]More info → Run anyway[/b] (Подробнее → Выполнить в любом случае). Программа ставится в [i]%LOCALAPPDATA%\Programs\H3VR2 Mod Manager[/i] (права администратора не нужны) и создаёт ярлыки на рабочем столе и в меню «Пуск».
+[*]Закройте Venture и нажмите [b]Install[/b] (Установить).
+[*]Добавьте моды на странице модов, затем запустите H3VR2 в Venture.
+[/list]
+Откатить: страница модов → [b]Restore original game[/b] (Вернуть оригинальную игру) или Параметры Windows → Приложения → H3VR2 Mod Manager → Удалить. Файлы игры никогда не покидают ваш ПК.
+
+[size=4][b]Отчёты об ошибках (можно выключить)[/b][/size]
+Пока программа открыта, она отправляет свой лог автору (Sentry, хранится в ЕС): что она делает (установки, моды, ошибки), какие страницы и кнопки вы открываете (но никогда не то, что вы вводите), версии программы, игры, Venture и Windows. Пути с вашим именем пользователя и IP-адреса скрываются. Файлы игры, сохранения и данные аккаунта не отправляются. Выключить: страница Help (Помощь) → [b]Send diagnostic reports to the author[/b] (Отправлять отчёты об ошибках автору).
+
+[size=4][b]Помощь[/b][/size]
+Лог игры: [i]%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.log[/i]. Лог программы: страница Help (Помощь) → [b]Program logs[/b] (Логи программы). Проблемы с программой: вкладка Bugs или комментарии здесь, или Discord [b]immortal_souul[/b]. Проблемы с чужими модами: пишите их авторам.
+
+[size=4][b]Как сделана программа (как использовался ИИ)[/b][/size]
+Код программы написан ИИ-ассистентом [b]Claude[/b] (Anthropic) под моим руководством. Я решал, что она должна делать и как выглядеть, и проверял каждую версию на своём ПК и в своём шлеме. Сгенерированных ИИ рисунков, моделей, текстур и звуков в ней нет.
+
+[size=4][b]Лицензия[/b][/size]
+© 2026 ImmortalSouull. Все права защищены — H3VR2 Mod Manager [b]не open source[/b]. Он публикуется только здесь, на Nexus Mods, и на [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]GitHub[/url]. Можно пользоваться им и показывать его в видео и на стримах (указав название программы, автора ImmortalSouull и страницу, откуда вы её скачали, со ссылкой) и добавлять его в коллекции Nexus (Nexus Collections). Перезаливы, изменённые версии, переводы и использование кода — только с моего разрешения, Discord: [b]immortal_souul[/b]. Чужие моды принадлежат их авторам. Полные условия: [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/blob/main/LICENSE]LICENSE[/url]; сторонние компоненты: [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Polski]
+[size=5][b]H3VR2 Mod Manager[/b][/size]
+Menedżer modów do [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (wersja na Quest), w którą gra się na PC przez [b]Venture[/b]. Jeden przycisk dodaje loader modów do twojej własnej kopii gry; potem dodajesz mody ([i].qmod[/i]), włączasz je, wyłączasz i usuwasz w jednym oknie. Bez wiersza poleceń, bez narzędzi Androida.
+
+[color=#9a948e]Stworzony z pomocą AI (Claude) pod kierunkiem autora i przetestowany przez autora. Nie jest powiązany z twórcami gry, Meta ani Venture. Nie przechowujemy tu ani nie rozpowszechniamy żadnych plików gry.[/color]
+
+[b]Aktualna wersja: 1.1.0[/b]. Ten plik to instalator [b]bez modów[/b]. Każdy z naszych modów ma też na swojej stronie plik „Mod Manager with <mod>”: ten sam program z tym modem w środku. Dostępny także na [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/releases]GitHub Releases[/url].
+
+[size=4][b]Co robi[/b][/size]
+[list]
+[*]Sam znajduje grę i Venture (na dowolnym dysku, dowolna wersja Venture)
+[*][b]Install[/b]: dodaje loader modów do [b]twojej[/b] kopii gry i zachowuje oryginał; [b]Restore original game[/b] to cofa
+[*]Strona modów: dodaj [i].qmod[/i] (przyciskiem, przeciągając albo dwuklikiem na pliku), zobacz, co to za mod i czego potrzebuje, włączaj i wyłączaj mody, usuwaj je. Zależności instalują się same
+[*]Strony ustawień naszych modów (Hands of a Pro, Cursed) z przełącznikami i suwakami; zmiany działają w uruchomionej grze
+[*]Informuje, gdy gra, Venture albo Mod Manager ma nowszą wersję, i sam się aktualizuje
+[*]5 języków: English, Русский, Polski, Deutsch, Español
+[*][b]Narzędzia:[/b] sprawdzenie instalacji z naprawą (także tuż przed uruchomieniem gry), powrót każdego moda do jednej z 3 poprzednich wersji, dziennik wszystkich zmian, profile modów, kopia zapasowa i przywracanie zapisów gry, „Collect logs” w jednym pliku zip
+[*]Motywy z własnymi kolorami
+[/list]
+
+[size=4][b]Nasze mody[/b][/size]
+[list]
+[*][b]H3VR2: Hands of a Pro[/b] — taktyczne animacje dłoni: profesjonalne chwyty dla każdej broni, przeładowania ręką, noże i triki
+[*][b]H3VR2: Cursed[/b] — każdy nabój, magazynek, łódka i dodatek pasuje do wszystkiego
+[/list]
+Później pojawi się kolekcja ze wszystkimi naszymi modami.
+
+[size=4][b]Wymagania[/b][/size]
+[list]
+[*]Windows 10 lub 11 (okno korzysta z Microsoft Edge WebView2, który jest częścią Windows)
+[*]Własna, kupiona kopia H3VR2, wersja gry [b]20261210B[/b], w [b]Venture 0.3.0 (Alpha)[/b]
+[*][b]Tylko PC / Venture[/b] — zmodowana gra nie uruchomi się na samym Queście
+[/list]
+
+[size=4][b]Instalacja[/b][/size]
+[list=1]
+[*]Rozpakuj zip i uruchom [i]H3VR2-Mod-Manager-Setup.exe[/i]. Windows może pokazać „nieznany wydawca”: [b]More info → Run anyway[/b]. Program instaluje się w [i]%LOCALAPPDATA%\Programs\H3VR2 Mod Manager[/i] (bez uprawnień administratora) ze skrótami na pulpicie i w menu Start.
+[*]Zamknij Venture i naciśnij [b]Install[/b].
+[*]Dodaj mody na stronie modów, a potem uruchom H3VR2 w Venture.
+[/list]
+Cofnięcie: strona modów → [b]Restore original game[/b] albo Ustawienia Windows → Aplikacje → H3VR2 Mod Manager → Odinstaluj. Pliki gry nigdy nie opuszczają twojego PC.
+
+[size=4][b]Raporty błędów (można wyłączyć)[/b][/size]
+Gdy aplikacja jest otwarta, wysyła swój log autorowi (Sentry, przechowywane w UE): co robi (instalacje, mody, błędy), jakie strony i przyciski otwierasz (nigdy to, co wpisujesz), wersje aplikacji, gry, Venture i Windows. Ścieżki z twoją nazwą użytkownika i adresy IP są ukrywane. Nie są wysyłane żadne pliki gry, zapisy ani dane konta. Wyłączenie: strona Help → [b]Send diagnostic reports to the author[/b].
+
+[size=4][b]Pomoc[/b][/size]
+Log gry: [i]%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.log[/i]. Log aplikacji: strona Help → [b]Program logs[/b]. Problemy z aplikacją: zakładka Bugs albo komentarze tutaj, albo Discord [b]immortal_souul[/b]. Problemy z modami innych osób: zgłaszaj je ich autorom.
+
+[size=4][b]Jak powstał (jak użyto AI)[/b][/size]
+Kod programu napisał asystent AI [b]Claude[/b] (Anthropic) pod moim kierunkiem. Ja decydowałem, co ma robić i jak wyglądać, i testowałem każdą wersję na własnym PC i w goglach. Program nie zawiera grafik, modeli, tekstur ani dźwięków wygenerowanych przez AI.
+
+[size=4][b]Licencja[/b][/size]
+© 2026 ImmortalSouull. Wszelkie prawa zastrzeżone — H3VR2 Mod Manager [b]nie jest open source[/b]. Jest publikowany tylko tutaj na Nexus Mods i na [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]GitHubie[/url]. Możesz go używać i pokazywać w filmach i na streamach (podając nazwę programu, jego autora ImmortalSouull i stronę, z której go pobrałeś, z linkiem) oraz dodawać go do Nexus Collections. Ponowne wrzucanie, zmienione wersje, tłumaczenia i ponowne użycie kodu wymagają mojej zgody — Discord: [b]immortal_souul[/b]. Mody innych osób należą do ich autorów. Pełne warunki: [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/blob/main/LICENSE]LICENSE[/url]; elementy stron trzecich: [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Deutsch]
+[size=5][b]H3VR2 Mod Manager[/b][/size]
+Ein Mod-Manager für [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (die Quest-Version), gespielt auf dem PC über [b]Venture[/b]. Ein Knopf bringt den Mod-Loader in deine eigene Kopie des Spiels; danach fügst du Mods ([i].qmod[/i]) hinzu, schaltest sie ein und aus und entfernst sie, alles in einem Fenster. Keine Kommandozeile, keine Android-Tools.
+
+[color=#9a948e]Mit KI (Claude) unter der Leitung des Autors erstellt und vom Autor getestet. Steht in keiner Verbindung zu den Entwicklern des Spiels, Meta oder Venture. Hier werden keine Spieldateien gespeichert oder verbreitet.[/color]
+
+[b]Aktuelle Version: 1.1.0[/b]. Diese Datei ist der Installer [b]ohne Mods[/b]. Jeder unserer Mods hat auf seiner eigenen Seite außerdem eine Datei „Mod Manager with <mod>“: dasselbe Programm mit diesem Mod darin. Auch auf [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/releases]GitHub Releases[/url].
+
+[size=4][b]Was er kann[/b][/size]
+[list]
+[*]Findet das Spiel und Venture von selbst (beliebiges Laufwerk, beliebige Venture-Version)
+[*][b]Install[/b]: fügt den Mod-Loader zu [b]deiner[/b] Kopie des Spiels hinzu und behält das Original; [b]Restore original game[/b] macht das rückgängig
+[*]Mods-Seite: Füg eine [i].qmod[/i] hinzu (per Knopf, Drag & Drop oder Doppelklick auf die Datei), sieh dir an, was sie ist und was sie braucht, schalte Mods ein und aus, entferne sie. Abhängigkeiten kommen von selbst
+[*]Einstellungsseiten für unsere Mods (Hands of a Pro, Cursed) mit Schaltern und Schiebereglern; Änderungen wirken im laufenden Spiel
+[*]Sagt dir, wenn es für das Spiel, Venture oder den Mod Manager eine neuere Version gibt, und aktualisiert sich selbst
+[*]5 Sprachen: English, Русский, Polski, Deutsch, Español
+[*][b]Werkzeuge:[/b] Installationsprüfung mit Reparatur (auch direkt vor dem Spielstart), jeden Mod auf eine seiner 3 vorherigen Versionen zurücksetzen, Protokoll aller Änderungen, Mod-Profile, Sicherung und Wiederherstellung der Spielstände, „Collect logs“ in einer ZIP-Datei
+[*]Designs mit eigenen Farben
+[/list]
+
+[size=4][b]Unsere Mods[/b][/size]
+[list]
+[*][b]H3VR2: Hands of a Pro[/b] — taktische Handanimationen: Profi-Griffe für jede Waffe, Nachladen von Hand, Messer und Tricks
+[*][b]H3VR2: Cursed[/b] — jede Patrone, jedes Magazin, jeder Ladestreifen und jedes Anbauteil passt überall
+[/list]
+Eine Collection mit all unseren Mods folgt.
+
+[size=4][b]Voraussetzungen[/b][/size]
+[list]
+[*]Windows 10 oder 11 (das Fenster nutzt Microsoft Edge WebView2, das zu Windows gehört)
+[*]Deine eigene, gekaufte Kopie von H3VR2, Spielversion [b]20261210B[/b], in [b]Venture 0.3.0 (Alpha)[/b]
+[*][b]Nur PC / Venture[/b] — das gemoddete Spiel läuft nicht auf einer Quest ohne PC
+[/list]
+
+[size=4][b]Installation[/b][/size]
+[list=1]
+[*]Entpacke das Zip und starte [i]H3VR2-Mod-Manager-Setup.exe[/i]. Windows meldet eventuell „unbekannter Herausgeber“: [b]More info → Run anyway[/b]. Das Programm installiert sich in [i]%LOCALAPPDATA%\Programs\H3VR2 Mod Manager[/i] (ohne Adminrechte), mit Verknüpfungen auf dem Desktop und im Startmenü.
+[*]Schließ Venture und drück [b]Install[/b].
+[*]Füg auf der Mods-Seite Mods hinzu und starte dann H3VR2 in Venture.
+[/list]
+Rückgängig machen: Mods-Seite → [b]Restore original game[/b] oder Windows-Einstellungen → Apps → H3VR2 Mod Manager → Deinstallieren. Die Spieldateien verlassen nie deinen PC.
+
+[size=4][b]Fehlerberichte (abschaltbar)[/b][/size]
+Solange die App offen ist, schickt sie ihr Log an den Autor (Sentry, Speicherung in der EU): was sie tut (Installationen, Mods, Fehler), welche Seiten und Knöpfe du öffnest (nie, was du eintippst), die Versionen von App, Spiel, Venture und Windows. Pfade mit deinem Benutzernamen und IP-Adressen werden ausgeblendet. Es werden keine Spieldateien, Spielstände oder Kontodaten gesendet. Abschalten: Help-Seite → [b]Send diagnostic reports to the author[/b].
+
+[size=4][b]Hilfe[/b][/size]
+Spiel-Log: [i]%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.log[/i]. App-Log: Help-Seite → [b]Program logs[/b]. Probleme mit der App: Bugs-Tab oder Kommentare hier, oder Discord [b]immortal_souul[/b]. Probleme mit Mods anderer Leute: Sag ihren Autoren Bescheid.
+
+[size=4][b]Wie er entstanden ist (wie KI eingesetzt wurde)[/b][/size]
+Der Code des Programms wurde vom KI-Assistenten [b]Claude[/b] (Anthropic) unter meiner Leitung geschrieben. Ich habe entschieden, was es tun muss und wie es aussieht, und jede Version auf meinem eigenen PC und Headset getestet. Es sind keine KI-generierten Grafiken, Modelle, Texturen oder Sounds enthalten.
+
+[size=4][b]Lizenz[/b][/size]
+© 2026 ImmortalSouull. Alle Rechte vorbehalten — H3VR2 Mod Manager ist [b]nicht Open Source[/b]. Er wird nur hier auf Nexus Mods und auf [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]GitHub[/url] veröffentlicht. Du darfst ihn benutzen, in Videos und Streams zeigen (nenne das Programm, seinen Autor ImmortalSouull und die Seite, von der du ihn heruntergeladen hast, mit Link) und zu Nexus Collections hinzufügen. Re-Uploads, veränderte Versionen, Übersetzungen und die Wiederverwendung des Codes brauchen meine Erlaubnis — Discord: [b]immortal_souul[/b]. Mods anderer Leute gehören ihren Autoren. Vollständige Bedingungen: [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/blob/main/LICENSE]LICENSE[/url]; Teile von Drittanbietern: [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Español]
+[size=5][b]H3VR2 Mod Manager[/b][/size]
+Un gestor de mods para [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (la versión de Quest) jugado en PC a través de [b]Venture[/b]. Un solo botón pone el cargador de mods en tu propia copia del juego; luego añades mods ([i].qmod[/i]), los activas, los desactivas y los quitas en una sola ventana. Sin línea de comandos, sin herramientas de Android.
+
+[color=#9a948e]Hecho con IA (Claude) bajo la dirección del autor y probado por el autor. No está afiliado a los desarrolladores del juego, Meta ni Venture. Aquí no se guardan ni se distribuyen archivos del juego.[/color]
+
+[b]Versión actual: 1.1.0[/b]. Este archivo es el instalador [b]sin mods[/b]. Cada uno de nuestros mods tiene además en su propia página un archivo "Mod Manager with <mod>": el mismo programa con ese mod dentro. También en [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/releases]GitHub Releases[/url].
+
+[size=4][b]Qué hace[/b][/size]
+[list]
+[*]Encuentra el juego y Venture por sí solo (cualquier unidad, cualquier versión de Venture)
+[*][b]Install[/b]: añade el cargador de mods a [b]tu[/b] copia del juego y conserva el original; [b]Restore original game[/b] lo deshace
+[*]Página de mods: añade un [i].qmod[/i] (con el botón, arrastrando y soltando o con doble clic en el archivo), mira qué es y qué necesita, activa y desactiva mods, quítalos. Las dependencias se instalan solas
+[*]Páginas de ajustes para nuestros mods (Hands of a Pro, Cursed) con interruptores y deslizadores; los cambios se aplican con el juego en marcha
+[*]Te avisa cuando el juego, Venture o el Mod Manager tienen una versión más nueva, y se actualiza solo
+[*]5 idiomas: English, Русский, Polski, Deutsch, Español
+[*][b]Herramientas:[/b] comprobación de la instalación con reparación (también justo antes de jugar), volver cada mod a una de sus 3 versiones anteriores, registro de todos los cambios, perfiles de mods, copia de seguridad y restauración de tus partidas, «Collect logs» en un solo zip
+[*]Temas con tus propios colores
+[/list]
+
+[size=4][b]Nuestros mods[/b][/size]
+[list]
+[*][b]H3VR2: Hands of a Pro[/b] — animaciones tácticas de manos: agarres profesionales para cada arma, recargas a mano, cuchillos y trucos
+[*][b]H3VR2: Cursed[/b] — cualquier cartucho, cargador, peine y accesorio encaja en cualquier sitio
+[/list]
+Más adelante llegará una colección con todos nuestros mods.
+
+[size=4][b]Requisitos[/b][/size]
+[list]
+[*]Windows 10 u 11 (la ventana usa Microsoft Edge WebView2, que forma parte de Windows)
+[*]Tu propia copia comprada de H3VR2, versión del juego [b]20261210B[/b], en [b]Venture 0.3.0 (Alpha)[/b]
+[*][b]Solo PC / Venture[/b] — el juego con mods no funciona en una Quest sin PC
+[/list]
+
+[size=4][b]Instalación[/b][/size]
+[list=1]
+[*]Descomprime el zip y ejecuta [i]H3VR2-Mod-Manager-Setup.exe[/i]. Windows puede decir "editor desconocido": [b]More info → Run anyway[/b]. Se instala en [i]%LOCALAPPDATA%\Programs\H3VR2 Mod Manager[/i] (sin permisos de administrador) con accesos directos en el escritorio y en el menú Inicio.
+[*]Cierra Venture y pulsa [b]Install[/b].
+[*]Añade mods en la página de mods y luego inicia H3VR2 en Venture.
+[/list]
+Deshacer: página de mods → [b]Restore original game[/b], o Configuración de Windows → Aplicaciones → H3VR2 Mod Manager → Desinstalar. Los archivos del juego nunca salen de tu PC.
+
+[size=4][b]Informes de errores (se pueden desactivar)[/b][/size]
+Mientras la aplicación está abierta, envía su log al autor (Sentry, almacenado en la UE): lo que hace (instalaciones, mods, errores), qué páginas y botones abres (nunca lo que escribes) y las versiones de la aplicación, el juego, Venture y Windows. Las rutas con tu nombre de usuario y las direcciones IP se ocultan. No se envían archivos del juego, partidas guardadas ni datos de cuenta. Para desactivarlo: página Help → [b]Send diagnostic reports to the author[/b].
+
+[size=4][b]Ayuda[/b][/size]
+Log del juego: [i]%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.log[/i]. Log de la aplicación: página Help → [b]Program logs[/b]. Problemas con la aplicación: la pestaña Bugs o los comentarios de aquí, o Discord [b]immortal_souul[/b]. Problemas con mods de otras personas: avisa a sus autores.
+
+[size=4][b]Cómo se hizo (cómo se usó la IA)[/b][/size]
+El código del programa lo escribió el asistente de IA [b]Claude[/b] (Anthropic) bajo mi dirección. Yo decidí qué debía hacer y cómo debía verse, y probé cada versión en mi propio PC y visor. No se incluyen imágenes, modelos, texturas ni audio generados por IA.
+
+[size=4][b]Licencia[/b][/size]
+© 2026 ImmortalSouull. Todos los derechos reservados — H3VR2 Mod Manager [b]no es de código abierto[/b]. Solo se publica aquí en Nexus Mods y en [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]GitHub[/url]. Puedes usarlo, mostrarlo en vídeos y directos (indicando el nombre del programa, su autor ImmortalSouull y la página de la que lo descargaste, con un enlace) y añadirlo a Nexus Collections. Volver a subirlo, versiones modificadas, traducciones y reutilizar el código requieren mi permiso — Discord: [b]immortal_souul[/b]. Los mods de otras personas pertenecen a sus autores. Términos completos: [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/blob/main/LICENSE]LICENSE[/url]; componentes de terceros: [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
