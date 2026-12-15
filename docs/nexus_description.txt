@@ -1,4 +1,4 @@
-[size=5][b]H3VR2 Mod Manager[/b][/size]
+[size=5][b]Mod Manager[/b][/size]
 A mod manager for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (the Quest build) played on PC through [b]Venture[/b]. One button puts the mod loader into your own copy of the game; then add mods ([i].qmod[/i]), switch them on and off and remove them in one window. No command line, no Android tools.
 
 [color=#9a948e]Made with AI (Claude) under the author's direction and tested by the author. Not affiliated with the game's developers, Meta or Venture. No game files are stored or distributed here.[/color]
@@ -20,8 +20,8 @@ A mod manager for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (the Quest build
 
 [size=4][b]Our mods[/b][/size]
 [list]
-[*][b]H3VR2: Hands of a Pro[/b] - tactical hand animations: pro grips for every gun, reloads by hand, knives and tricks
-[*][b]H3VR2: Cursed[/b] - any round, magazine, clip and attachment fits anything
+[*][b]Hands of a Pro[/b] - tactical hand animations: pro grips for every gun, reloads by hand, knives and tricks
+[*][b]Cursed[/b] - any round, magazine, clip and attachment fits anything
 [/list]
 A collection with all our mods will follow.
 
@@ -53,7 +53,7 @@ The program's code was written by the AI assistant [b]Claude[/b] (Anthropic) und
 © 2026 ImmortalSouull. All rights reserved - H3VR2 Mod Manager is [b]not open source[/b]. It is published only here on Nexus Mods and on [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]GitHub[/url]. You may use it and show it in videos and streams (name the program, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission - Discord: [b]immortal_souul[/b]. Other people's mods belong to their authors. Full terms: [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/blob/main/LICENSE]LICENSE[/url]; third-party parts: [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
 
 [spoiler=Русский]
-[size=5][b]H3VR2 Mod Manager[/b][/size]
+[size=5][b]Mod Manager[/b][/size]
 Менеджер модов для [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (сборка для Quest), в которую играют на ПК через [b]Venture[/b]. Одна кнопка ставит загрузчик модов в вашу собственную копию игры; дальше добавляйте моды ([i].qmod[/i]), включайте, выключайте и удаляйте их в одном окне. Без командной строки, без инструментов Android.
 
 [color=#9a948e]Сделано с помощью ИИ (Claude) под руководством автора и проверено автором. Не связано с разработчиками игры, Meta или Venture. Здесь не хранятся и не распространяются файлы игры.[/color]
@@ -75,8 +75,8 @@ The program's code was written by the AI assistant [b]Claude[/b] (Anthropic) und
 
 [size=4][b]Наши моды[/b][/size]
 [list]
-[*][b]H3VR2: Hands of a Pro[/b] — тактические анимации рук: профессиональные хваты для любого оружия, перезарядка руками, ножи и трюки
-[*][b]H3VR2: Cursed[/b] — любой патрон, магазин, обойма и обвес подходят куда угодно
+[*][b]Hands of a Pro[/b] — тактические анимации рук: профессиональные хваты для любого оружия, перезарядка руками, ножи и трюки
+[*][b]Cursed[/b] — любой патрон, магазин, обойма и обвес подходят куда угодно
 [/list]
 Позже появится коллекция со всеми нашими модами.
 
@@ -109,7 +109,7 @@ The program's code was written by the AI assistant [b]Claude[/b] (Anthropic) und
 [/spoiler]
 
 [spoiler=Polski]
-[size=5][b]H3VR2 Mod Manager[/b][/size]
+[size=5][b]Mod Manager[/b][/size]
 Menedżer modów do [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (wersja na Quest), w którą gra się na PC przez [b]Venture[/b]. Jeden przycisk dodaje loader modów do twojej własnej kopii gry; potem dodajesz mody ([i].qmod[/i]), włączasz je, wyłączasz i usuwasz w jednym oknie. Bez wiersza poleceń, bez narzędzi Androida.
 
 [color=#9a948e]Stworzony z pomocą AI (Claude) pod kierunkiem autora i przetestowany przez autora. Nie jest powiązany z twórcami gry, Meta ani Venture. Nie przechowujemy tu ani nie rozpowszechniamy żadnych plików gry.[/color]
@@ -131,8 +131,8 @@ Menedżer modów do [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (wersja na Que
 
 [size=4][b]Nasze mody[/b][/size]
 [list]
-[*][b]H3VR2: Hands of a Pro[/b] — taktyczne animacje dłoni: profesjonalne chwyty dla każdej broni, przeładowania ręką, noże i triki
-[*][b]H3VR2: Cursed[/b] — każdy nabój, magazynek, łódka i dodatek pasuje do wszystkiego
+[*][b]Hands of a Pro[/b] — taktyczne animacje dłoni: profesjonalne chwyty dla każdej broni, przeładowania ręką, noże i triki
+[*][b]Cursed[/b] — każdy nabój, magazynek, łódka i dodatek pasuje do wszystkiego
 [/list]
 Później pojawi się kolekcja ze wszystkimi naszymi modami.
 
@@ -165,7 +165,7 @@ Kod programu napisał asystent AI [b]Claude[/b] (Anthropic) pod moim kierunkiem.
 [/spoiler]
 
 [spoiler=Deutsch]
-[size=5][b]H3VR2 Mod Manager[/b][/size]
+[size=5][b]Mod Manager[/b][/size]
 Ein Mod-Manager für [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (die Quest-Version), gespielt auf dem PC über [b]Venture[/b]. Ein Knopf bringt den Mod-Loader in deine eigene Kopie des Spiels; danach fügst du Mods ([i].qmod[/i]) hinzu, schaltest sie ein und aus und entfernst sie, alles in einem Fenster. Keine Kommandozeile, keine Android-Tools.
 
 [color=#9a948e]Mit KI (Claude) unter der Leitung des Autors erstellt und vom Autor getestet. Steht in keiner Verbindung zu den Entwicklern des Spiels, Meta oder Venture. Hier werden keine Spieldateien gespeichert oder verbreitet.[/color]
@@ -187,8 +187,8 @@ Ein Mod-Manager für [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (die Quest-Ve
 
 [size=4][b]Unsere Mods[/b][/size]
 [list]
-[*][b]H3VR2: Hands of a Pro[/b] — taktische Handanimationen: Profi-Griffe für jede Waffe, Nachladen von Hand, Messer und Tricks
-[*][b]H3VR2: Cursed[/b] — jede Patrone, jedes Magazin, jeder Ladestreifen und jedes Anbauteil passt überall
+[*][b]Hands of a Pro[/b] — taktische Handanimationen: Profi-Griffe für jede Waffe, Nachladen von Hand, Messer und Tricks
+[*][b]Cursed[/b] — jede Patrone, jedes Magazin, jeder Ladestreifen und jedes Anbauteil passt überall
 [/list]
 Eine Collection mit all unseren Mods folgt.
 
@@ -221,7 +221,7 @@ Der Code des Programms wurde vom KI-Assistenten [b]Claude[/b] (Anthropic) unter 
 [/spoiler]
 
 [spoiler=Español]
-[size=5][b]H3VR2 Mod Manager[/b][/size]
+[size=5][b]Mod Manager[/b][/size]
 Un gestor de mods para [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (la versión de Quest) jugado en PC a través de [b]Venture[/b]. Un solo botón pone el cargador de mods en tu propia copia del juego; luego añades mods ([i].qmod[/i]), los activas, los desactivas y los quitas en una sola ventana. Sin línea de comandos, sin herramientas de Android.
 
 [color=#9a948e]Hecho con IA (Claude) bajo la dirección del autor y probado por el autor. No está afiliado a los desarrolladores del juego, Meta ni Venture. Aquí no se guardan ni se distribuyen archivos del juego.[/color]
@@ -243,8 +243,8 @@ Un gestor de mods para [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (la versió
 
 [size=4][b]Nuestros mods[/b][/size]
 [list]
-[*][b]H3VR2: Hands of a Pro[/b] — animaciones tácticas de manos: agarres profesionales para cada arma, recargas a mano, cuchillos y trucos
-[*][b]H3VR2: Cursed[/b] — cualquier cartucho, cargador, peine y accesorio encaja en cualquier sitio
+[*][b]Hands of a Pro[/b] — animaciones tácticas de manos: agarres profesionales para cada arma, recargas a mano, cuchillos y trucos
+[*][b]Cursed[/b] — cualquier cartucho, cargador, peine y accesorio encaja en cualquier sitio
 [/list]
 Más adelante llegará una colección con todos nuestros mods.
 
