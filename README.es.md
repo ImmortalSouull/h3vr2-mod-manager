@@ -6,7 +6,7 @@ Un gestor de mods para **Hot Dogs, Horseshoes & Hand Grenades 2** (la versión d
 Un solo botón pone el cargador de mods en tu propia copia del juego; luego añades mods (`.qmod`), los activas,
 los desactivas y los quitas en una sola ventana. Sin línea de comandos, sin herramientas de Android.
 
-**Versión actual: 1.1.4.** Descargas: [Releases](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases) · Nexus Mods (el enlace aparecerá aquí cuando se apruebe la página del juego).
+**Versión actual: 1.1.5.** Descargas: [Releases](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases) · Nexus Mods (el enlace aparecerá aquí cuando se apruebe la página del juego).
 
 > Hecho con IA (Claude) bajo la dirección del autor y probado por el autor. No está afiliado a los desarrolladores
 > del juego, Meta ni Venture. Aquí no se guardan ni se distribuyen archivos del juego.
