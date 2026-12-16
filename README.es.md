@@ -6,7 +6,7 @@ Un gestor de mods para **Hot Dogs, Horseshoes & Hand Grenades 2** (la versión d
 Un solo botón pone el cargador de mods en tu propia copia del juego; luego añades mods (`.qmod`), los activas,
 los desactivas y los quitas en una sola ventana. Sin línea de comandos, sin herramientas de Android.
 
-**Versión actual: 1.1.3.** Descargas: [Releases](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases) · Nexus Mods (el enlace aparecerá aquí cuando se apruebe la página del juego).
+**Versión actual: 1.1.4.** Descargas: [Releases](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases) · Nexus Mods (el enlace aparecerá aquí cuando se apruebe la página del juego).
 
 > Hecho con IA (Claude) bajo la dirección del autor y probado por el autor. No está afiliado a los desarrolladores
 > del juego, Meta ni Venture. Aquí no se guardan ni se distribuyen archivos del juego.
@@ -22,6 +22,7 @@ los desactivas y los quitas en una sola ventana. Sin línea de comandos, sin her
 | `H3VR2-Mod-Manager-<ver>.zip` | El Mod Manager y el cargador de mods, **sin mods** |
 | `H3VR2-Mod-Manager-prohands-<ver>.zip` | + [H3VR2: Hands of a Pro](https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro) (animaciones tácticas de manos) |
 | `H3VR2-Mod-Manager-cursed-<ver>.zip` | + [H3VR2: Cursed](https://github.com/ImmortalSouull/h3vr2-cursed) (cualquier cartucho, cargador y accesorio encaja en cualquier sitio) |
+| `H3VR2-Mod-Manager-h3mp2-<ver>.zip` | + [H3MP2](https://github.com/ImmortalSouull/h3mp2) (cooperativo y PvP en red) y Cursed |
 
 Todas las ediciones son el mismo programa y se actualizan solas a la siguiente versión de la misma edición. Más
 adelante llegará una colección con todos nuestros mods.
@@ -60,7 +61,9 @@ Los archivos del juego nunca salen de tu PC.
 
 Mientras la aplicación está abierta, envía su log al autor (Sentry, almacenado en la UE): lo que hace (instalaciones,
 mods, errores), qué páginas y botones abres (nunca lo que escribes) y las versiones de la aplicación, el juego, Venture
-y Windows. Las rutas con tu nombre de usuario y las direcciones IP se ocultan. No se envían archivos del juego, partidas
+y Windows. Del juego envía también el registro del juego de Venture: todas las líneas de nuestros mods, los errores y
+bloqueos del juego, los FPS y los cierres inesperados (las partidas jugadas con la app cerrada se envían en su
+siguiente inicio). Las rutas con tu nombre de usuario y las direcciones IP se ocultan. No se envían archivos del juego, partidas
 guardadas ni datos de cuenta. Para desactivarlo: página Help → **Send diagnostic reports to the author**.
 
 ## Ayuda

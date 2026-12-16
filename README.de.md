@@ -6,7 +6,7 @@ Ein Mod-Manager für **Hot Dogs, Horseshoes & Hand Grenades 2** (die Quest-Versi
 Ein Knopf bringt den Mod-Loader in deine eigene Kopie des Spiels; danach fügst du Mods (`.qmod`) hinzu, schaltest
 sie ein und aus und entfernst sie, alles in einem Fenster. Keine Kommandozeile, keine Android-Tools.
 
-**Aktuelle Version: 1.1.3.** Downloads: [Releases](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases) · Nexus Mods (der Link folgt hier, sobald die Spielseite freigegeben ist).
+**Aktuelle Version: 1.1.4.** Downloads: [Releases](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases) · Nexus Mods (der Link folgt hier, sobald die Spielseite freigegeben ist).
 
 > Mit KI (Claude) unter der Leitung des Autors erstellt und vom Autor getestet. Steht in keiner Verbindung zu den
 > Entwicklern des Spiels, Meta oder Venture. Hier werden keine Spieldateien gespeichert oder verbreitet.
@@ -22,6 +22,7 @@ sie ein und aus und entfernst sie, alles in einem Fenster. Keine Kommandozeile, 
 | `H3VR2-Mod-Manager-<ver>.zip` | Der Mod Manager und der Mod-Loader, **ohne Mods** |
 | `H3VR2-Mod-Manager-prohands-<ver>.zip` | + [H3VR2: Hands of a Pro](https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro) (taktische Handanimationen) |
 | `H3VR2-Mod-Manager-cursed-<ver>.zip` | + [H3VR2: Cursed](https://github.com/ImmortalSouull/h3vr2-cursed) (jede Patrone, jedes Magazin und jedes Anbauteil passt überall) |
+| `H3VR2-Mod-Manager-h3mp2-<ver>.zip` | + [H3MP2](https://github.com/ImmortalSouull/h3mp2) (Koop und PvP im Netzwerk) und Cursed |
 
 Jede Edition ist dasselbe Programm und aktualisiert sich selbst auf die nächste Version derselben Edition. Eine
 Collection mit all unseren Mods folgt.
@@ -60,7 +61,9 @@ Die Spieldateien verlassen nie deinen PC.
 
 Solange die App offen ist, schickt sie ihr Log an den Autor (Sentry, Speicherung in der EU): was sie tut (Installationen,
 Mods, Fehler), welche Seiten und Knöpfe du öffnest (nie, was du eintippst), die Versionen von App, Spiel, Venture und
-Windows. Pfade mit deinem Benutzernamen und IP-Adressen werden ausgeblendet. Es werden keine Spieldateien, Spielstände
+Windows. Aus dem Spiel schickt sie auch das Spiel-Log von Venture: jede Zeile unserer Mods, Fehler und Hänger des Spiels,
+die Bildrate und Abstürze (Spiele bei geschlossener App gehen beim nächsten Start mit).
+Pfade mit deinem Benutzernamen und IP-Adressen werden ausgeblendet. Es werden keine Spieldateien, Spielstände
 oder Kontodaten gesendet. Abschalten: Help-Seite → **Send diagnostic reports to the author**.
 
 ## Hilfe

@@ -6,7 +6,7 @@ Menedżer modów do **Hot Dogs, Horseshoes & Hand Grenades 2** (wersja na Quest)
 Jeden przycisk dodaje loader modów do twojej własnej kopii gry; potem dodajesz mody (`.qmod`), włączasz je,
 wyłączasz i usuwasz w jednym oknie. Bez wiersza poleceń, bez narzędzi Androida.
 
-**Aktualna wersja: 1.1.3.** Pobieranie: [Releases](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases) · Nexus Mods (link pojawi się tutaj, gdy strona gry zostanie zatwierdzona).
+**Aktualna wersja: 1.1.4.** Pobieranie: [Releases](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases) · Nexus Mods (link pojawi się tutaj, gdy strona gry zostanie zatwierdzona).
 
 > Stworzony z pomocą AI (Claude) pod kierunkiem autora i przetestowany przez autora. Nie jest powiązany z twórcami
 > gry, Meta ani Venture. Nie przechowujemy tu ani nie rozpowszechniamy żadnych plików gry.
@@ -22,6 +22,7 @@ wyłączasz i usuwasz w jednym oknie. Bez wiersza poleceń, bez narzędzi Androi
 | `H3VR2-Mod-Manager-<ver>.zip` | Mod Manager i loader modów, **bez modów** |
 | `H3VR2-Mod-Manager-prohands-<ver>.zip` | + [H3VR2: Hands of a Pro](https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro) (taktyczne animacje dłoni) |
 | `H3VR2-Mod-Manager-cursed-<ver>.zip` | + [H3VR2: Cursed](https://github.com/ImmortalSouull/h3vr2-cursed) (każdy nabój, magazynek i dodatek pasuje do wszystkiego) |
+| `H3VR2-Mod-Manager-h3mp2-<ver>.zip` | + [H3MP2](https://github.com/ImmortalSouull/h3mp2) (kooperacja i PvP przez sieć) i Cursed |
 
 Każde wydanie to ten sam program i samo aktualizuje się do kolejnej wersji tego samego wydania. Później pojawi się
 kolekcja ze wszystkimi naszymi modami.
@@ -60,6 +61,8 @@ Pliki gry nigdy nie opuszczają twojego PC.
 
 Gdy aplikacja jest otwarta, wysyła swój log autorowi (Sentry, przechowywane w UE): co robi (instalacje, mody,
 błędy), jakie strony i przyciski otwierasz (nigdy to, co wpisujesz), wersje aplikacji, gry, Venture i Windows.
+Z gry wysyła też log gry z Venture: wszystkie linie naszych modów, błędy i zawieszenia gry, liczbę klatek i
+awarie (gry rozegrane przy zamkniętej aplikacji idą przy jej następnym uruchomieniu).
 Ścieżki z twoją nazwą użytkownika i adresy IP są ukrywane. Nie są wysyłane żadne pliki gry, zapisy ani dane konta.
 Wyłączenie: strona Help → **Send diagnostic reports to the author**.
 

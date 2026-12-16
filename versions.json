@@ -13,20 +13,25 @@
     "releases": "https://github.com/Villagers654/Venture/releases"
   },
   "manager": {
-    "version": "1.1.3",
-    "asset": "H3VR2-Mod-Manager-1.1.3.zip",
-    "sha256": "09e56ed0eaf3d06a7d1ffa4a1de8c5aeda4f6d9a885340830480407ee8e24ee4"
+    "version": "1.1.4",
+    "asset": "H3VR2-Mod-Manager-1.1.4.zip",
+    "sha256": "72aeaea6b51d2947989a9d39ec2c6bdfe771784eb6a2dce5a996e2642f963343"
   },
   "editions": {
     "prohands": {
-      "version": "1.1.3",
-      "asset": "H3VR2-Mod-Manager-prohands-1.1.3.zip",
-      "sha256": "b443c0efe4c04475837dfa2519a97fa2ff4b5b8de371c60a8dedbbfaebe7a94b"
+      "version": "1.1.4",
+      "asset": "H3VR2-Mod-Manager-prohands-1.1.4.zip",
+      "sha256": "4bee074290359bd1bc79266115ad969d1a9392817dc3ef727ecd4e5f8fef77b5"
     },
     "cursed": {
-      "version": "1.1.3",
-      "asset": "H3VR2-Mod-Manager-cursed-1.1.3.zip",
-      "sha256": "ef8756b22a4955cc41a582d36c8ed23696dafda610c3833a70fdfbc6b2b431d1"
+      "version": "1.1.4",
+      "asset": "H3VR2-Mod-Manager-cursed-1.1.4.zip",
+      "sha256": "d915a260870e114eab37bb3a47d17538a56338d408cdca752bcc5c00d877b9be"
+    },
+    "h3mp2": {
+      "version": "1.1.4",
+      "asset": "H3VR2-Mod-Manager-h3mp2-1.1.4.zip",
+      "sha256": "8e9a6c3c135043e9f92a0919d41d6c56892edb99c56285d8c5f3e84d4cf6a250"
     }
   }
 }

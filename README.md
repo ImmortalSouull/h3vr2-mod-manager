@@ -6,7 +6,7 @@ A mod manager for **Hot Dogs, Horseshoes & Hand Grenades 2** (the Quest build) p
 One button puts the mod loader into your own copy of the game; then add mods (`.qmod`), switch them on and off and
 remove them in one window. No command line, no Android tools.
 
-**Current version: 1.1.3.** Downloads: [Releases](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases) · Nexus Mods (link below once the game page is approved).
+**Current version: 1.1.4.** Downloads: [Releases](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases) · Nexus Mods (link below once the game page is approved).
 
 > Made with AI (Claude) under the author's direction and tested by the author. Not affiliated with the game's
 > developers, Meta or Venture. No game files are stored or distributed here.
@@ -22,6 +22,7 @@ remove them in one window. No command line, no Android tools.
 | `H3VR2-Mod-Manager-<ver>.zip` | The Mod Manager and the mod loader, **no mods** |
 | `H3VR2-Mod-Manager-prohands-<ver>.zip` | + [H3VR2: Hands of a Pro](https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro) (tactical hand animations) |
 | `H3VR2-Mod-Manager-cursed-<ver>.zip` | + [H3VR2: Cursed](https://github.com/ImmortalSouull/h3vr2-cursed) (any round, magazine and attachment fits anything) |
+| `H3VR2-Mod-Manager-h3mp2-<ver>.zip` | + [H3MP2](https://github.com/ImmortalSouull/h3mp2) (co-op and PvP multiplayer) and Cursed |
 
 Every edition is the same program and updates itself to the next version of the same edition. A collection with all
 our mods will follow.
@@ -60,6 +61,8 @@ The game files never leave your PC.
 
 While the app is open it sends its log to the author (Sentry, stored in the EU): what it does (installs, mods,
 errors), which pages and buttons you open (never what you type), the app, game, Venture and Windows versions.
+From the game it also sends Venture's game log: every line of our mods, the game's errors and freezes, the
+frame rate and crashes (games played while the app was closed go at its next start).
 Paths with your user name and IP addresses are hidden. No game files, saves or account data are sent.
 Turn it off: Help page → **Send diagnostic reports to the author**.
 
