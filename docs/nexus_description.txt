@@ -3,7 +3,7 @@ A mod manager for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (the Quest build
 
 [color=#9a948e]Made with AI (Claude) under the author's direction and tested by the author. Not affiliated with the game's developers, Meta or Venture. No game files are stored or distributed here.[/color]
 
-[b]Current version: 1.1.7[/b]. This file is the installer [b]without mods[/b]. Every one of our mods also has a "Mod Manager with <mod>" file on its own page: the same program with that mod inside. Also on [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/releases]GitHub Releases[/url].
+[b]Current version: 1.1.8[/b]. This file is the installer [b]without mods[/b]. Every one of our mods also has a "Mod Manager with <mod>" file on its own page: the same program with that mod inside. Also on [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/releases]GitHub Releases[/url].
 
 [size=4][b]What it does[/b][/size]
 [list]
@@ -58,7 +58,7 @@ The program's code was written by the AI assistant [b]Claude[/b] (Anthropic) und
 
 [color=#9a948e]Сделано с помощью ИИ (Claude) под руководством автора и проверено автором. Не связано с разработчиками игры, Meta или Venture. Здесь не хранятся и не распространяются файлы игры.[/color]
 
-[b]Текущая версия: 1.1.7[/b]. Этот файл — установщик [b]без модов[/b]. У каждого нашего мода на его собственной странице есть ещё файл «Mod Manager with <mod>»: та же программа с этим модом внутри. Также в [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/releases]GitHub Releases[/url].
+[b]Текущая версия: 1.1.8[/b]. Этот файл — установщик [b]без модов[/b]. У каждого нашего мода на его собственной странице есть ещё файл «Mod Manager with <mod>»: та же программа с этим модом внутри. Также в [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/releases]GitHub Releases[/url].
 
 [size=4][b]Что умеет[/b][/size]
 [list]
@@ -114,7 +114,7 @@ Menedżer modów do [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (wersja na Que
 
 [color=#9a948e]Stworzony z pomocą AI (Claude) pod kierunkiem autora i przetestowany przez autora. Nie jest powiązany z twórcami gry, Meta ani Venture. Nie przechowujemy tu ani nie rozpowszechniamy żadnych plików gry.[/color]
 
-[b]Aktualna wersja: 1.1.7[/b]. Ten plik to instalator [b]bez modów[/b]. Każdy z naszych modów ma też na swojej stronie plik „Mod Manager with <mod>”: ten sam program z tym modem w środku. Dostępny także na [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/releases]GitHub Releases[/url].
+[b]Aktualna wersja: 1.1.8[/b]. Ten plik to instalator [b]bez modów[/b]. Każdy z naszych modów ma też na swojej stronie plik „Mod Manager with <mod>”: ten sam program z tym modem w środku. Dostępny także na [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/releases]GitHub Releases[/url].
 
 [size=4][b]Co robi[/b][/size]
 [list]
@@ -170,7 +170,7 @@ Ein Mod-Manager für [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (die Quest-Ve
 
 [color=#9a948e]Mit KI (Claude) unter der Leitung des Autors erstellt und vom Autor getestet. Steht in keiner Verbindung zu den Entwicklern des Spiels, Meta oder Venture. Hier werden keine Spieldateien gespeichert oder verbreitet.[/color]
 
-[b]Aktuelle Version: 1.1.7[/b]. Diese Datei ist der Installer [b]ohne Mods[/b]. Jeder unserer Mods hat auf seiner eigenen Seite außerdem eine Datei „Mod Manager with <mod>“: dasselbe Programm mit diesem Mod darin. Auch auf [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/releases]GitHub Releases[/url].
+[b]Aktuelle Version: 1.1.8[/b]. Diese Datei ist der Installer [b]ohne Mods[/b]. Jeder unserer Mods hat auf seiner eigenen Seite außerdem eine Datei „Mod Manager with <mod>“: dasselbe Programm mit diesem Mod darin. Auch auf [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/releases]GitHub Releases[/url].
 
 [size=4][b]Was er kann[/b][/size]
 [list]
@@ -226,7 +226,7 @@ Un gestor de mods para [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (la versió
 
 [color=#9a948e]Hecho con IA (Claude) bajo la dirección del autor y probado por el autor. No está afiliado a los desarrolladores del juego, Meta ni Venture. Aquí no se guardan ni se distribuyen archivos del juego.[/color]
 
-[b]Versión actual: 1.1.7[/b]. Este archivo es el instalador [b]sin mods[/b]. Cada uno de nuestros mods tiene además en su propia página un archivo "Mod Manager with <mod>": el mismo programa con ese mod dentro. También en [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/releases]GitHub Releases[/url].
+[b]Versión actual: 1.1.8[/b]. Este archivo es el instalador [b]sin mods[/b]. Cada uno de nuestros mods tiene además en su propia página un archivo "Mod Manager with <mod>": el mismo programa con ese mod dentro. También en [url=https://github.com/ImmortalSouull/h3vr2-mod-manager/releases]GitHub Releases[/url].
 
 [size=4][b]Qué hace[/b][/size]
 [list]
