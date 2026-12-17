@@ -6,7 +6,7 @@ Ein Mod-Manager für **Hot Dogs, Horseshoes & Hand Grenades 2** (die Quest-Versi
 Ein Knopf bringt den Mod-Loader in deine eigene Kopie des Spiels; danach fügst du Mods (`.qmod`) hinzu, schaltest
 sie ein und aus und entfernst sie, alles in einem Fenster. Keine Kommandozeile, keine Android-Tools.
 
-**Aktuelle Version: 1.1.8.** Downloads: [Releases](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases) · Nexus Mods (der Link folgt hier, sobald die Spielseite freigegeben ist).
+**Aktuelle Version: 1.1.9.** Downloads: [Releases](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases) · Nexus Mods (der Link folgt hier, sobald die Spielseite freigegeben ist).
 
 > Mit KI (Claude) unter der Leitung des Autors erstellt und vom Autor getestet. Steht in keiner Verbindung zu den
 > Entwicklern des Spiels, Meta oder Venture. Hier werden keine Spieldateien gespeichert oder verbreitet.
