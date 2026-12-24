@@ -2,11 +2,13 @@
 
 [English](README.md) | [Русский](README.ru.md) | [Polski](README.pl.md) | [Deutsch](README.de.md) | **Español**
 
-Un gestor de mods para **Hot Dogs, Horseshoes & Hand Grenades 2** (la versión de Quest) jugado en PC a través de **Venture**.
-Un solo botón pone el cargador de mods en tu propia copia del juego; luego añades mods (`.qmod`), los activas,
+Un gestor de mods para **Hot Dogs, Horseshoes & Hand Grenades 2** en PC: con **Venture** (la versión de Quest)
+o en **RETUBED** (el juego reconstruido para PC VR).
+Un solo botón pone el cargador de mods en tu propia copia del juego; luego añades mods, los activas,
 los desactivas y los quitas en una sola ventana. Sin línea de comandos, sin herramientas de Android.
 
-**Versión actual: 1.1.9.** Descargas: [Releases](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases) · Nexus Mods (el enlace aparecerá aquí cuando se apruebe la página del juego).
+**Versión actual: 1.3.0.** Descargas: [Releases](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases) · Nexus Mods (el enlace aparecerá aquí cuando se apruebe la página del juego).
+Lista de cambios de todas las versiones: [docs/CHANGELOG.md](docs/CHANGELOG.md) (en inglés).
 
 > Hecho con IA (Claude) bajo la dirección del autor y probado por el autor. No está afiliado a los desarrolladores
 > del juego, Meta ni Venture. Aquí no se guardan ni se distribuyen archivos del juego.
@@ -14,6 +16,8 @@ los desactivas y los quitas en una sola ventana. Sin línea de comandos, sin her
 ![](docs/images/mm_status_es.jpg)
 
 ![](docs/images/mm_mods_es.jpg)
+
+![](docs/images/mm_new_es.jpg)
 
 ## Ediciones
 
@@ -29,32 +33,34 @@ adelante llegará una colección con todos nuestros mods.
 
 ## Qué hace
 
-- Encuentra el juego y Venture por sí solo (cualquier unidad, cualquier versión de Venture).
-- **Install loader**: añade el cargador de mods a **tu** copia del juego y conserva el original; **Restore original game** lo deshace.
-- Página de mods: añade un `.qmod` (con el botón, arrastrando y soltando o con doble clic en el archivo), mira qué es y
+- Encuentra el juego, Venture y RETUBED por sí solo (cualquier unidad). Si tienes los dos, al iniciar pregunta dónde juegas; puedes elegir uno por defecto.
+- **Instalar cargador**: añade el cargador de mods a **tu** copia del juego y conserva el original; **Restaurar juego original** lo deshace.
+- Página de mods: añade un mod, `.qmod` para Venture o `.zip` para RETUBED (con el botón, arrastrando y soltando o con doble clic en el archivo), mira qué es y
   qué necesita, activa y desactiva mods, quítalos. Las dependencias se instalan solas.
-- Páginas de ajustes para nuestros mods (Hands of a Pro, Cursed) con interruptores y deslizadores.
+- Páginas de ajustes para nuestros mods (H3MP2, Cursed, Hands of a Pro) con interruptores y deslizadores.
 - Te avisa cuando el juego, Venture o el Mod Manager tienen una versión más nueva, y se actualiza solo.
 - 5 idiomas: English, Русский, Polski, Deutsch, Español.
-- **Herramientas:** comprobación de la instalación con reparación (también justo antes de jugar), volver cada mod a una de sus 3 versiones anteriores, registro de todos los cambios, perfiles de mods, copia de seguridad y restauración de tus partidas, «Collect logs» en un solo zip.
-- Temas con tus propios colores.
+- **Página «Jugar» (con H3MP2):** únete a un servidor de tu red o con el código de un amigo y comprueba que tú y un amigo tenéis los mismos mods (enviaos una línea de texto; funciona también entre Venture y RETUBED).
+- **Herramientas:** comprobación de la instalación con reparación (también justo antes de jugar), volver cada mod a una de sus 3 versiones anteriores (página «Mods», botón «Versiones anteriores»), registro de todos los cambios, perfiles de mods, copia de seguridad y restauración de tus partidas, «Reunir registros» en un solo zip.
+- Dos estilos (Opciones → Estilo; sin H3MP2: Herramientas → Estilo): el clásico, con temas y tus propios colores, y uno nuevo como el búnker del juego. El menú de la muñeca en el juego lo sigue (con H3MP2 1.2.0 o posterior).
 - **Catálogo:** un [catálogo abierto de mods de H3VR2](https://github.com/ImmortalSouull/h3vr2-mod-catalog) dentro del programa: instalación con un clic, cualquier autor puede proponer su mod.
 
 ## Requisitos
 
 - Windows 10 u 11 (la ventana usa Microsoft Edge WebView2, que forma parte de Windows).
-- Tu propia copia comprada de H3VR2, versión del juego **20261210B**, en **Venture 0.3.0 (Alpha)**.
-- **Solo PC / Venture.** El juego con mods no funciona en una Quest sin PC.
+- Tu propia copia comprada de H3VR2, versión del juego **20261215C**, en **Venture 0.3.0** o posterior o en **RETUBED** creado con esa versión.
+- **Solo PC.** El juego con mods no funciona en una Quest sin PC.
 
 ## Instalación
 
 1. Descarga el zip de la edición que quieras desde Releases (o Nexus Mods), descomprímelo y ejecuta el `Setup.exe` que hay dentro.
    Windows puede decir "editor desconocido": **More info → Run anyway**. Se instala en
    `%LOCALAPPDATA%\Programs\H3VR2 Mod Manager` (sin permisos de administrador) con accesos directos en el escritorio y en el menú Inicio.
-2. Cierra Venture y pulsa **Install** (la edición con un mod instala también ese mod).
-3. Inicia H3VR2 en Venture.
+2. Venture: ciérralo y pulsa **Instalar cargador**. En la edición con un mod el botón lo nombra, por ejemplo **Instalar cargador y Cursed**, y lo instala también.
+   RETUBED: deja que cree el juego una vez, luego pulsa **Activar mods** e instala el mod en la página de mods.
+3. Inicia H3VR2.
 
-Deshacer: página de mods → **Restore original game**, o Configuración de Windows → Aplicaciones → H3VR2 Mod Manager → Desinstalar.
+Deshacer: página de mods → **Restaurar juego original**, o Configuración de Windows → Aplicaciones → H3VR2 Mod Manager → Desinstalar.
 Los archivos del juego nunca salen de tu PC.
 
 ## Informes de errores (se pueden desactivar)
@@ -63,12 +69,15 @@ Mientras la aplicación está abierta, envía su log al autor (Sentry, almacenad
 mods, errores), qué páginas y botones abres (nunca lo que escribes) y las versiones de la aplicación, el juego, Venture
 y Windows. Del juego envía también el registro del juego de Venture: todas las líneas de nuestros mods, los errores y
 bloqueos del juego, los FPS y los cierres inesperados (las partidas jugadas con la app cerrada se envían en su
-siguiente inicio). Las rutas con tu nombre de usuario y las direcciones IP se ocultan. No se envían archivos del juego, partidas
-guardadas ni datos de cuenta. Para desactivarlo: página Help → **Send diagnostic reports to the author**.
+siguiente inicio). De forma temporal, mientras se optimiza H3MP2, tras cada partida con él se envían también lecturas de
+memoria y FPS y la cantidad de RAM. Los apodos, los números de cuenta, las direcciones IP y las rutas con tu nombre de
+usuario se quitan en tu PC antes de enviar; en su lugar el informe lleva un código aleatorio (Ayuda → Diagnóstico y privacidad,
+puedes crear otro). No se envían archivos del juego, partidas
+guardadas ni datos de cuenta. Para desactivarlo: página «Ayuda» → **Enviar informes de diagnóstico al autor**.
 
 ## Ayuda
 
-Log del juego: `%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.log`. Log de la aplicación: página Help → **Program logs**.
+Log del juego: `%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.log`. Log de la aplicación: página «Ayuda» → **Registros del programa**.
 Problemas con la aplicación: pestaña Bugs / comentarios en Nexus Mods, GitHub Issues o Discord **immortal_souul**.
 Problemas con mods de otras personas: avisa a sus autores.
 
