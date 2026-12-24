@@ -1,37 +1,40 @@
 {
   "schema": 1,
   "game": {
-    "versionName": "20261210B",
-    "versionCode": "200596",
-    "newest": "20261210B",
-    "newestCode": "200596"
+    "versionName": "20261215C",
+    "versionCode": "200599",
+    "newest": "20261215C",
+    "newestCode": "200599"
   },
   "venture": {
-    "stable": "0.2.5.1",
-    "alpha": "0.3.0-alpha.19",
+    "stable": "0.3.2.4",
+    "alpha": "",
     "download": "https://venture-emu.org/",
     "releases": "https://github.com/Villagers654/Venture/releases"
   },
   "manager": {
-    "version": "1.1.9",
-    "asset": "H3VR2-Mod-Manager-1.1.9.zip",
-    "sha256": "8b36e3597a3e1b370375a541f6525b4e627588c26fc6d804c2854508f0f0f454"
+    "version": "1.3.0",
+    "asset": "H3VR2-Mod-Manager-1.3.0.zip",
+    "sha256": "70a47e792521e67ee7215275da294be4306d55424015bcb0da89f83667ea0be9"
   },
   "editions": {
     "prohands": {
-      "version": "1.1.9",
-      "asset": "H3VR2-Mod-Manager-prohands-1.1.9.zip",
-      "sha256": "d1255cee93d59e190b7fafb75e8aabcb9ea451be8df787adc2a4a6f6b33a25f5"
+      "version": "1.3.0",
+      "asset": "H3VR2-Mod-Manager-prohands-1.3.0.zip",
+      "sha256": "0688e303fe9ab1b04d04a412988785219e271f62852c1e8d4159c40124f94987"
     },
     "cursed": {
-      "version": "1.1.9",
-      "asset": "H3VR2-Mod-Manager-cursed-1.1.9.zip",
-      "sha256": "d7ba47943db7398faafa070f09f6527f84ba421e7c8f188e64bbcc7985bf2d04"
+      "version": "1.3.0",
+      "asset": "H3VR2-Mod-Manager-cursed-1.3.0.zip",
+      "sha256": "046edb070c2eba300aac2257f78479217e4a0ea53f65f156a4bd6d192749fdad"
     },
     "h3mp2": {
-      "version": "1.1.9",
-      "asset": "H3VR2-Mod-Manager-h3mp2-1.1.9.zip",
-      "sha256": "693b8269a64682ad9b8d44a03835913817e5fe644a92689e2caae463e6dc6433"
+      "version": "1.3.0",
+      "asset": "H3VR2-Mod-Manager-h3mp2-1.3.0.zip",
+      "sha256": "db2572f4d9543d193da4efc99d888bd6beb41a1c027b6276450be1b1f119d5e2"
     }
+  },
+  "diagnostics": {
+    "h3mp2_timeline": true
   }
 }
