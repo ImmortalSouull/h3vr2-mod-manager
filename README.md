@@ -7,7 +7,7 @@ A mod manager for **Hot Dogs, Horseshoes & Hand Grenades 2** played on PC throug
 One button puts the mod loader into your own copy of the game; then add mods, switch them on and off and
 remove them in one window. No command line, no Android tools.
 
-**Current version: 1.3.0.** Downloads: [Releases](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases) · Nexus Mods (link below once the game page is approved).
+**Current version: 1.3.0.1.** Downloads: [Releases](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases) · Nexus Mods (link below once the game page is approved).
 Changelog of every version: [docs/CHANGELOG.md](docs/CHANGELOG.md).
 
 > Made with AI (Claude) under the author's direction and tested by the author. Not affiliated with the game's

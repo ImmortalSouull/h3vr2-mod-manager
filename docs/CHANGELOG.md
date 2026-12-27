@@ -4,6 +4,23 @@
 
 Every public version of the Mod Manager, the newest first. Files and checksums are in the notes of each version.
 
+## 1.3.0.1 (27 December 2026)
+
+Game: 20261215C · [Notes and files](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases/tag/v1.3.0.1)
+
+### Changed
+- **Mods of any size.** The Mod Manager no longer has a limit on how big a mod may be, for Venture (`.qmod`) and for RETUBED
+  (`.zip`): dropped on the window, chosen with the button, opened by double-click or taken from the catalog.
+- **A big file is read piece by piece,** so it does not fill the memory of your PC. The window says which file it is checking.
+- **Not enough free space?** The manager says so, with how much is needed and how much is free. The mod you had stays.
+- **Going back to an earlier version** works for big Venture mods too. An earlier version of a mod over 256 MB is kept only if
+  at least 10 GB stay free on your disk, so these copies never fill it up.
+
+### Fixed
+- **Big mods were refused as "damaged" or "too big"** although the file was fine. For Venture it depended on the size after
+  unpacking (256 MB), so even a file of about 100 MB could be refused. Dropped files stopped at 200 MB, and downloads from the
+  catalog at 256 MB. All of these limits are gone.
+
 ## 1.3.0 (24 December 2026)
 
 Game: 20261215C · [Notes and files](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases/tag/v1.3.0)

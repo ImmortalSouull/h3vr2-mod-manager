@@ -7,7 +7,7 @@ albo w **RETUBED** (gra przebudowana na PC VR).
 Jeden przycisk dodaje loader modów do twojej własnej kopii gry; potem dodajesz mody, włączasz je,
 wyłączasz i usuwasz w jednym oknie. Bez wiersza poleceń, bez narzędzi Androida.
 
-**Aktualna wersja: 1.3.0.** Pobieranie: [Releases](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases) · Nexus Mods (link pojawi się tutaj, gdy strona gry zostanie zatwierdzona).
+**Aktualna wersja: 1.3.0.1.** Pobieranie: [Releases](https://github.com/ImmortalSouull/h3vr2-mod-manager/releases) · Nexus Mods (link pojawi się tutaj, gdy strona gry zostanie zatwierdzona).
 Lista zmian wszystkich wersji: [docs/CHANGELOG.md](docs/CHANGELOG.md) (po angielsku).
 
 > Stworzony z pomocą AI (Claude) pod kierunkiem autora i przetestowany przez autora. Nie jest powiązany z twórcami
